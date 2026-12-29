@@ -1,1 +1,1 @@
-{"versionCode": 3, "versionName": "0.3", "url": "https://raw.githubusercontent.com/cunghung/uwah-counter-apk/main/uwah-counter.apk", "note": "更新檔準備搬到私人的地方：這一版會先到運費系統下載（要有暗號），不通才用舊的更新點。設定裡看得到上次從哪裡查更新；菜單更新到第 2 版（新售價）、一次超過 99 份不會再算錯"}
+{"versionCode": 4, "versionName": "0.4", "url": "https://raw.githubusercontent.com/cunghung/uwah-counter-apk/main/uwah-counter.apk", "note": "結帳時可以選哪一天取餐：不是今天取的會標「預購單」，練習清單也會標；到了取餐那天，上面的按鈕會提醒今天有幾張要取"}
