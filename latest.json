@@ -1,1 +1,1 @@
-{"versionCode": 4, "versionName": "0.4", "url": "https://raw.githubusercontent.com/cunghung/uwah-counter-apk/main/uwah-counter.apk", "note": "結帳時可以選哪一天取餐：不是今天取的會標「預購單」，練習清單也會標；到了取餐那天，上面的按鈕會提醒今天有幾張要取"}
+{"versionCode": 5, "versionName": "0.5", "url": "https://raw.githubusercontent.com/cunghung/uwah-counter-apk/main/uwah-counter.apk", "note": "預購單補強：過了半夜或平板睡醒，上面的「今天要取」會自己更新；取餐日沒選好（清空、過去的日子、超過一年）不讓存，會請你重選；還沒到取餐日的預購單不會被舊資料清理帶走"}
