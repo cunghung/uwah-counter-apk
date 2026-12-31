@@ -1,1 +1,1 @@
-{"versionCode": 7, "versionName": "0.7", "url": "https://raw.githubusercontent.com/cunghung/uwah-counter-apk/main/uwah-counter.apk", "note": "點餐點直接進「已點餐點」，要調整再點那一列；選內容的格子貼在已點餐點旁邊；數量有加減鈕。套餐、有大小份、有必選的還是會先請你選"}
+{"versionCode": 8, "versionName": "0.8", "url": "https://raw.githubusercontent.com/cunghung/uwah-counter-apk/main/uwah-counter.apk", "note": "套餐改成跟大麥一樣：每一格用按的選，點選好的那一樣就在旁邊調整；按鈕改成「完成」；已點餐點不再寫「修改」；結帳旁邊多了「清空」和「合併」"}
